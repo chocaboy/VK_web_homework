@@ -1,6 +1,6 @@
 module gitlab.vk-golang.ru/vk-golang/lectures
 
-go 1.25
+go 1.25.0
 
 require (
 	github.com/IBM/sarama v1.46.3
@@ -20,7 +20,7 @@ require (
 	github.com/hashicorp/consul/api v1.15.3
 	github.com/hashicorp/vault/api v1.8.2
 	github.com/icrowley/fake v0.0.0-20220625154756-3c7517006344
-	github.com/jackc/pgx/v5 v5.7.6
+	github.com/jackc/pgx/v5 v5.9.0
 	github.com/jinzhu/gorm v1.9.16
 	github.com/joho/godotenv v1.4.0
 	github.com/julienschmidt/httprouter v1.3.0
